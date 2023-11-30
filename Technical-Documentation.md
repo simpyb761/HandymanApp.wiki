@@ -1,4 +1,3 @@
-# Technical Documentation
 
 ## The Purpose
 This application functions as an exemplar repository for Do-It-Yourself (DIY) how-to projects, serving the primary purpose of instructing users on various tasks. It is equipped with multimedia elements, such as YouTube videos, a step-by-step guide, and a Google Maps locator, enhancing user experience by facilitating tool location within their proximity, among other informational fields. For instance, users seeking guidance on changing a car tire can effortlessly access a consolidated page containing comprehensive instructions.
