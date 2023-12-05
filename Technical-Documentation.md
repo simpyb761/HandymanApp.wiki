@@ -7,7 +7,7 @@ The foundational architecture of the application is based on the Model-View-Cont
 Introducing an additional layer, the Google Maps API component was integrated to further augment the application's capabilities, as well as show a new technology. Lastly, meticulous attention was given to the user interface through the implementation of Bootstrap CSS, enhancing the aesthetic appeal and user interaction across all pages.
 
 ## External Data Sources
-
+https://developers.google.com/maps/documentation/embed/get-started
 ## Authors
 Ben Simpson, Mel Eman, & Scott Wesenberg
 
